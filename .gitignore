@@ -43,3 +43,4 @@ test-offload-sessions.sh
 *.tar.gz
 # Local agent work artifacts
 .sisyphus/
+opencode-plugin/dist/
